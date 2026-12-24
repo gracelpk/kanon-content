@@ -1,19 +1,31 @@
 {
  "current": {
-  "bgImage": "images/2026-12-24-evening-bg.jpg",
-  "day": "2026-12-24",
-  "dollImage": "images/2026-12-24-evening-doll.png",
-  "era": "聖誕限定",
-  "id": "pinklight-2026-12-24-evening",
-  "jp": "メリークリスマスイブ！今日は特別な日だね。君と過ごせて嬉しい。楽しんでいこう！",
-  "label": "聖誕限定・粉紅燈光造型",
-  "pairId": "pinklight",
-  "phase": "evening",
-  "sourceUrl": "https://sweetweb.jp/archives/158974/",
-  "tag": "聖誕限定",
+  "bgImage": "images/2026-12-25-morning-bg.jpg",
+  "day": "2026-12-25",
+  "dollImage": "",
+  "dollPosition": {
+   "x": 0.18,
+   "y": 0.78
+  },
+  "era": "Aurora期・聖誕朝早",
+  "faceBoxes": [
+   [
+    0.42,
+    0.24,
+    0.21,
+    0.2
+   ]
+  ],
+  "id": "aurora-whitesuit-2026-12-25-morning",
+  "jp": "おはよう、メリークリスマス！白いスーツで迎える朝、ちょっと特別でしょ。暖かくして、今日も楽しんでいこう！",
+  "label": "Aurora 白西裝造型・聖誕朝早",
+  "pairId": "aurora-whitesuit",
+  "phase": "morning",
+  "sourceUrl": "https://bezzy.jp/2026/12/96551/?gallery=96551&aid=94958&gn=10",
+  "tag": "聖誕限定・Aurora",
   "who": "KANON",
   "year": 2026,
-  "zh": "聖誕快樂！今日係特別嘅日子，同你一齊過好開心。開心咁去啦！"
+  "zh": "早晨，聖誕快樂！著住白西裝迎接朝早，係咪有少少特別？著暖啲，今日都開心咁去啦！"
  },
  "focusLines": [
   {
@@ -35,6 +47,34 @@
   "noon": "12:30"
  },
  "history": [
+  {
+   "bgImage": "images/2026-12-25-morning-bg.jpg",
+   "day": "2026-12-25",
+   "dollImage": "",
+   "dollPosition": {
+    "x": 0.18,
+    "y": 0.78
+   },
+   "era": "Aurora期・聖誕朝早",
+   "faceBoxes": [
+    [
+     0.42,
+     0.24,
+     0.21,
+     0.2
+    ]
+   ],
+   "id": "aurora-whitesuit-2026-12-25-morning",
+   "jp": "おはよう、メリークリスマス！白いスーツで迎える朝、ちょっと特別でしょ。暖かくして、今日も楽しんでいこう！",
+   "label": "Aurora 白西裝造型・聖誕朝早",
+   "pairId": "aurora-whitesuit",
+   "phase": "morning",
+   "sourceUrl": "https://bezzy.jp/2026/12/96551/?gallery=96551&aid=94958&gn=10",
+   "tag": "聖誕限定・Aurora",
+   "who": "KANON",
+   "year": 2026,
+   "zh": "早晨，聖誕快樂！著住白西裝迎接朝早，係咪有少少特別？著暖啲，今日都開心咁去啦！"
+  },
   {
    "bgImage": "images/2026-12-24-evening-bg.jpg",
    "day": "2026-12-24",
@@ -197,12 +237,12 @@
   }
  ],
  "quote": {
-  "day": "2026-12-24",
-  "jp": "自分の持っている悩みを吐き出すっていうのは大事だと思うので、人にとりあえず言ってみる。",
-  "sourceLabel": "entax 獨家訪問",
-  "sourceUrl": "https://www.entax.news/interview/202611271915.html",
-  "zh": "我覺得將自己嘅煩惱講出嚟好重要，所以會試吓同人講咗先。"
+  "day": "2026-12-25",
+  "jp": "不思議とお金を出した僕の方がうれしい気持ちになったんです。",
+  "sourceLabel": "magacol（CLASSY.）STARGLOWインタビュー",
+  "sourceUrl": "https://magacol.jp/2026/12/02/1899409.html",
+  "zh": "奇怪地，反而係畀錢嗰個我，覺得更加開心。"
  },
- "updatedAt": "2026-12-24T19:56:19+08:00",
- "version": 3
+ "updatedAt": "2026-12-25T07:10:35+08:00",
+ "version": 4
 }
